@@ -1,0 +1,1 @@
+Aniversário Gabriel 26.12.2026
