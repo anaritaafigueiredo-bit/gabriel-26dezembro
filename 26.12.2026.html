@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b35">
+<title>Operação: Nível 26</title>
+<style>
+:root{--navy:#101b35;--blue:#193b69;--orange:#f28c28;--gold:#ffd45a;--cream:#fff4dc;--muted:#b9c8dc}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#294f7d 0,#101b35 48%,#090f20 100%);color:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}.wrap{max-width:760px;margin:auto;padding:20px 16px 48px}.top{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font-size:.76rem;letter-spacing:.13em;font-weight:800;gap:8px}.pill{border:1px solid #ffffff40;border-radius:99px;padding:6px 10px;white-space:nowrap}
+.hero,.panel{background:linear-gradient(145deg,#1d3d68ee,#101b35f5);border:1px solid #ffffff26;border-radius:24px;box-shadow:0 18px 50px #0005}.hero{padding:30px 22px;text-align:center;margin-top:18px;position:relative;overflow:hidden}.eyebrow{color:var(--gold);font-size:.75rem;letter-spacing:.2em;font-weight:900}.hero h1{font-size:clamp(2.2rem,10vw,4.2rem);line-height:.98;margin:12px 0;color:#fff;text-shadow:3px 4px 0 #a94c13}.hero p{color:#d8e4f3;line-height:1.55}.dragonballs{font-size:2rem;letter-spacing:.12em;margin:16px 0}.btn{border:0;border-radius:14px;padding:14px 18px;font-weight:900;background:linear-gradient(135deg,#ffd65b,#f28c28);color:#18233b;box-shadow:0 5px 0 #a94c13;display:inline-block}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a94c13}.btn.secondary{background:#e8eef8;box-shadow:0 5px 0 #91a6c1}.btn.ghost{background:transparent;color:var(--cream);border:1px solid #ffffff55;box-shadow:none}.panel{padding:22px;margin-top:18px}.hidden{display:none!important}.profile{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.stat{background:#ffffff10;border:1px solid #ffffff1b;border-radius:13px;padding:12px}.stat small{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em}.stat b{font-size:1.05rem}.progressline{height:10px;background:#ffffff20;border-radius:20px;overflow:hidden;margin:10px 0 4px}.progressfill{height:100%;width:0;background:linear-gradient(90deg,#ffb12e,#ffe27c);transition:width .3s}.mission{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid #ffffff20}.mission:last-child{border:0}.num{flex:0 0 42px;height:42px;border-radius:13px;background:var(--orange);color:#18233b;display:grid;place-items:center;font-weight:1000}.mission h3{margin:0 0 4px}.mission p{margin:0;color:#cbd8e8;font-size:.92rem;line-height:1.45}.tag{display:inline-block;color:var(--gold);font-size:.7rem;font-weight:900;letter-spacing:.1em;margin-bottom:5px}.choice{width:100%;text-align:left;background:#ffffff0d;color:var(--cream);border:1px solid #ffffff38;border-radius:17px;padding:17px;margin-top:12px}.choice strong{display:block;color:var(--gold);font-size:1rem;margin-bottom:5px}.choice span{color:#d7e2f0;font-size:.9rem;line-height:1.45}.choice:hover,.choice:focus{border-color:var(--gold);background:#ffffff18}.note{font-size:.82rem;color:#bac9dc;line-height:1.5}.footer{text-align:center;color:#8fa4bf;font-size:.75rem;margin:24px 0}.bigemoji{font-size:3rem;text-align:center;margin:8px}.missiontitle{font-size:clamp(1.7rem,7vw,2.4rem);margin:7px 0 10px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.actions .btn{flex:1;min-width:140px}.seal{border:2px dashed #ffd45a;border-radius:18px;padding:18px;text-align:center;margin-top:18px;color:var(--gold)}.selected{border-color:var(--gold);background:#ffd45a18}.status{border:1px solid #ffd45a66;background:#ffd45a12;padding:13px;border-radius:14px;margin:14px 0;color:#fff1c0}
+@media(min-width:600px){.hero{padding:42px}.panel{padding:28px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>CAPSULE CORP. · DIVISÃO DE MISSÕES</span><span class="pill">26.12.2026</span></div>
+
+  <section id="home" class="hero">
+    <div class="eyebrow">DOSSIER CONFIDENCIAL · ACESSO DO ANIVERSARIANTE</div>
+    <div class="dragonballs">🔴 🟠 ⭐ 🟡 ⭐ 🟠 🔴</div>
+    <h1>OPERAÇÃO<br>NÍVEL 26</h1>
+    <p>Gabriel, atingiste um novo nível.<br>Está na hora de descobrir o que a organização preparou para ti.</p>
+    <p class="note">Aviso: esta missão envolve comida, espírito natalício e uma quantidade suspeita de carinho da tua co-organizadora.</p>
+    <button class="btn" onclick="startGame()">INICIAR MISSÃO ▶</button>
+    <p class="note">O teu progresso fica guardado neste dispositivo.</p>
+  </section>
+
+  <section id="game" class="hidden">
+    <div class="panel">
+      <div class="eyebrow">FICHA DO GUERREIRO</div>
+      <h2 style="margin:8px 0 0;font-size:2rem">GABRIEL</h2>
+      <div class="profile">
+        <div class="stat"><small>Nível atual</small><b>26</b></div>
+        <div class="stat"><small>Classe</small><b>Guerreiro Saiyan</b></div>
+        <div class="stat"><small>Fraqueza conhecida</small><b>Francesinha</b></div>
+        <div class="stat"><small>Aliada principal</small><b>Ritinha 💗</b></div>
+      </div>
+      <p class="note">Competências especiais: apetite lendário, resistência a aventuras e capacidade de aturar a Rita em níveis avançados.</p>
+    </div>
+
+    <div class="panel">
+      <div class="eyebrow">MAPA DA AVENTURA</div>
+      <h2 style="margin:7px 0">Progresso da missão</h2>
+      <div class="progressline"><div id="progress" class="progressfill"></div></div>
+      <p id="progressText" class="note">0 de 5 etapas concluídas</p>
+      <div id="missionList"></div>
+    </div>
+
+    <section id="breakfast" class="panel">
+      <div class="eyebrow">MISSÃO 01 · PRIMEIRA DECISÃO DO GUERREIRO</div>
+      <div class="bigemoji">☀️ ☕</div>
+      <h2 class="missiontitle">Como queres começar o nível 26?</h2>
+      <p>Um guerreiro precisa de energia para enfrentar um dia lendário. Hoje, a primeira decisão é tua: preferes ser servido em casa ou manter uma tradição de aniversário?</p>
+      <button class="choice" id="homeBreakfast" onclick="chooseBreakfast('home')">
+        <strong>OPÇÃO A — PEQUENO-ALMOÇO EM CASA 🥐</strong>
+        <span>Hoje o serviço é por minha conta! Escolhes o que te apetece comer e eu preparo tudo. E, claro, não podia faltar o famoso galão com espuma que tantas vezes me fazes... desta vez, feito por mim! ☕❤️</span>
+      </button>
+      <button class="choice" id="cafeBreakfast" onclick="chooseBreakfast('cafe')">
+        <strong>OPÇÃO B — A TRADIÇÃO NO ESTRELA JÓIA 🥯</strong>
+        <span>Há tradições que não se podem quebrar! Vamos ao Estrela Jóia para a nossa habitual trança e um galão ou uma meia de leite. Afinal, o nível 26 merece começar como manda a tradição!</span>
+      </button>
+      <div id="breakfastConfirmation" class="status hidden"></div>
+      <div class="actions"><button id="breakfastDone" class="btn hidden" onclick="completeMission(0)">DECISÃO TOMADA · AVANÇAR ✓</button></div>
+      <p class="note">As duas opções desbloqueiam a mesma aventura. A escolha é tua, aniversariante!</p>
+    </section>
+
+    <section id="cake" class="panel hidden">
+      <div class="eyebrow">MISSÃO 02 · LABORATÓRIO DE BULMA</div>
+      <div class="bigemoji">🎂</div>
+      <h2 class="missiontitle">Projeto Super Saiyan: edição pastelaria</h2>
+      <p>A arma secreta desta operação tem três camadas! É necessário preparar a cobertura, montar o bolo e decorar a criação para que esteja à altura de um guerreiro de nível 26.</p>
+      <p class="note">Aviso: exige concentração, trabalho de equipa e resistência à tentação de provar tudo antes do tempo.</p>
+      <div class="actions">
+        <button class="btn ghost" onclick="goBack()">◀ VOLTAR</button>
+        <button class="btn" onclick="completeMission(1)">BOLO CONCLUÍDO ✓</button>
+      </div>
+    </section>
+
+    <section id="lunch" class="panel hidden">
+      <div class="eyebrow">MISSÃO 03 · BANQUETE DOS SAIYANS</div>
+      <div class="bigemoji">🍽️</div>
+      <h2 class="missiontitle">O regresso da bela francesinha</h2>
+      <p>Depois de uma longa pausa desde fevereiro, chegou o momento de assinalar um acontecimento histórico: o regresso da francesinha à vida do aniversariante!</p>
+      <p>Destino: <b>Taberna Londrina - Avenida de Londres, Guimarães.</b> Que a energia esteja contigo — e o apetite também.</p>
+      <p class="note">A organização recomenda aproveitar o almoço com calma para aproveitar este tão aguardado momento. Por isso, disfruta desta iguaria e COME DEVAGAR. Obrigada!</p>
+      <div class="actions">
+        <button class="btn ghost" onclick="goBack()">◀ VOLTAR</button>
+        <button class="btn" onclick="completeMission(2)">BANQUETE CONCLUÍDO ✓</button>
+      </div>
+    </section>
+
+    <section id="branch" class="panel hidden">
+      <div class="eyebrow">DECISÃO DO GUERREIRO · APÓS O ALMOÇO</div>
+      <div class="bigemoji">⚡</div>
+      <h2 class="missiontitle">E agora, Gabriel?</h2>
+      <p>Duas possibilidades. Uma aventura. A organização preparou uma recompensa especial, mas cabe-te decidir quando a queres reclamar.</p>
+      <button class="choice" id="routeNow" onclick="chooseRoute('now')">
+        <strong>OPÇÃO A — RECLAMAR A RECOMPENSA DOCE AGORA</strong>
+        <span>Há uma pequena recompensa à tua espera. Podes reclamá-la já e seguir depois para a próxima aventura.</span>
+      </button>
+      <button class="choice" id="routeLater" onclick="chooseRoute('later')">
+        <strong>OPÇÃO B — CONTINUAR A AVENTURA</strong>
+        <span>O espírito natalício chama por ti! Primeiro, uma visita ao mercado. A recompensa ficará reservada para mais tarde.</span>
+      </button>
+      <p class="note">A decisão é da tua inteira responsabilidade. A organização não aceita reclamações por excesso de entusiasmo. 😂</p>
+      <div class="actions"><button class="btn ghost" onclick="goBack()">◀ VOLTAR</button></div>
+    </section>
+
+    <section id="reward" class="panel hidden">
+      <div class="eyebrow">RECOMPENSA DESBLOQUEADA</div>
+      <div class="bigemoji">🍦</div>
+      <h2 class="missiontitle">A dívida dos deuses</h2>
+      <p>Na sequência de uma aposta perdida pela Rita, existe uma dívida antiga por liquidar. A organização procurou uma solução para este assunto pendente e preparou uma paragem especial no <b>Geladão</b>!</p>
+      <p><b>Nota oficial:</b> a dívida original era um Llaollao. A organização reconhece que a alternativa não é bem bem a mesma coisa, mas considera que, como é Natal ninguém leva a mal, por isso constitui uma tentativa séria de cumprimento. 😂</p>
+      <div class="actions">
+        <button class="btn ghost" onclick="goBack()">◀ VOLTAR</button>
+        <button class="btn" onclick="completeMission(3)">RECOMPENSA RECLAMADA ✓</button>
+      </div>
+    </section>
+
+    <section id="market" class="panel hidden">
+      <div class="eyebrow">MISSÃO 05 · REINO DE NATAL</div>
+      <div class="bigemoji">🎡 🎠 🎄</div>
+      <h2 class="missiontitle">A conquista do reino de Natal</h2>
+      <p>Chegou a hora de explorar o Mercado de Natal de Guimarães. E há um privilégio reservado ao aniversariante: tens direito a escolher a tua experiência!</p>
+      <button class="choice" id="ride-roda" onclick="selectRide('roda')"><strong>🎡 RODA GIGANTE</strong><span>Ver Guimarães de outra perspetiva.</span></button>
+      <button class="choice" id="ride-carrossel" onclick="selectRide('carrossel')"><strong>🎠 CARROSSEL</strong><span>Um clássico natalício.</span></button>
+      <button class="choice" id="ride-ambos" onclick="selectRide('ambos')"><strong>🎡 + 🎠 OS DOIS!</strong><span>Porque fazer 26 anos merece extravagâncias.</span></button>
+      <p id="rideResult" class="note"></p>
+      <div class="actions">
+        <button class="btn ghost" onclick="goBack()">◀ VOLTAR</button>
+        <button id="marketDone" class="btn hidden" onclick="completeMission(4)">MISSÃO CONCLUÍDA ✓</button>
+      </div>
+    </section>
+
+    <section id="ending" class="panel hidden">
+      <div class="eyebrow">MISSÃO GLOBAL CONCLUÍDA</div>
+      <div class="bigemoji">🐉 ❤️</div>
+      <h2 class="missiontitle">Nível 26 desbloqueado!</h2>
+      <p>Sobreviveste a mais um ano, completaste as missões e continuas a ter a tua companheira de aventuras ao teu lado.</p>
+      <p>Que nunca nos faltem viagens, gargalhadas, refeições, pequenas tradições, apostas duvidosas, mas acima de tudo o nosso amor e cumplicidade de sempre!</p>
+      <div class="seal"><b>PARA O MEU GUERREIRO FAVORITO<br>Amo-te mais que tudo para sempre 💗</b><br><br>Forever yours,<br>Ritinha 💗</div>
+      <div class="actions">
+        <button class="btn ghost" onclick="goBack()">◀ VOLTAR</button>
+        <button class="btn ghost" onclick="resetGame()">RECOMEÇAR A AVENTURA</button>
+      </div>
+    </section>
+  </section>
+  <div class="footer">UMA PRODUÇÃO DA ORGANIZAÇÃO · COM AMOR E ALGUMA FALTA DE JUÍZO</div>
+</div>
+<script>
+const missions=[
+ {name:"O pequeno-almoço dos guerreiros",place:"Estrela Jóia ou pequeno-almoço em casa",emoji:"☕"},
+ {name:"Projeto Super Saiyan",place:"Montagem e decoração do bolo",emoji:"🎂"},
+ {name:"O regresso da bela francesinha",place:"Taberna Londrina",emoji:"🍽️"},
+ {name:"A dívida dos deuses",place:"Recompensa doce",emoji:"⭐"},
+ {name:"A conquista do reino de Natal",place:"Mercado de Natal de Guimarães",emoji:"🎄"}
+];
+const KEY="operacaoNivel26Gabriel_v2";
+let state={done:[],route:null,ride:null,breakfast:null,cur:null};
+const sections=["breakfast","cake","lunch","branch","reward","market","ending"];
+const breakfastMsg={
+ home:"Escolha registada: pequeno-almoço em casa! A cozinheira de serviço promete dar o seu melhor no galão com espuma. ☕❤️",
+ cafe:"Escolha registada: Estrela Jóia! A tradição da trança e do galão/meia de leite continua viva. 🥯"
+};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&Array.isArray(s.done))state={...state,...s};}catch(e){}}
+
+/* Ordem das etapas, de acordo com a rota escolhida */
+function sequence(){
+ const s=["breakfast","cake","lunch","branch"];
+ if(state.route==="later")s.push("market","reward");else s.push("reward","market");
+ s.push("ending");return s;
+}
+function show(id){
+ state.cur=id;save();
+ sections.forEach(s=>document.getElementById(s).classList.toggle("hidden",s!==id));
+ document.getElementById(id).scrollIntoView({behavior:"smooth",block:"start"});
+}
+function goNext(){const s=sequence();const i=s.indexOf(state.cur);show(s[Math.min(i+1,s.length-1)]);}
+function goBack(){const s=sequence();const i=s.indexOf(state.cur);if(i>0)show(s[i-1]);}
+
+function startGame(){
+ document.getElementById("home").classList.add("hidden");
+ document.getElementById("game").classList.remove("hidden");
+ renderList();restoreChoices();show(state.cur||nextSection());
+}
+function renderList(){
+ const list=document.getElementById("missionList");
+ list.innerHTML=missions.map((m,i)=>`<div class="mission"><div class="num">${state.done.includes(i)?"✓":m.emoji}</div><div><h3>${m.name}</h3><p>${m.place}</p></div></div>`).join("");
+ document.getElementById("progress").style.width=(state.done.length/5*100)+"%";
+ document.getElementById("progressText").textContent=state.done.length+" de 5 etapas concluídas";
+}
+function nextSection(){
+ if(!state.done.includes(0))return "breakfast";
+ if(!state.done.includes(1))return "cake";
+ if(!state.done.includes(2))return "lunch";
+ if(!state.route)return "branch";
+ if(state.route==="now"){
+   if(!state.done.includes(3))return "reward";
+   if(!state.done.includes(4))return "market";
+ }else{
+   if(!state.done.includes(4))return "market";
+   if(!state.done.includes(3))return "reward";
+ }
+ return "ending";
+}
+function restoreChoices(){
+ ["homeBreakfast","cafeBreakfast"].forEach(id=>document.getElementById(id).classList.remove("selected"));
+ const box=document.getElementById("breakfastConfirmation");
+ if(state.breakfast){
+   document.getElementById(state.breakfast==="home"?"homeBreakfast":"cafeBreakfast").classList.add("selected");
+   box.textContent=breakfastMsg[state.breakfast];box.classList.remove("hidden");
+   document.getElementById("breakfastDone").classList.remove("hidden");
+ }else{box.classList.add("hidden");document.getElementById("breakfastDone").classList.add("hidden");}
+
+ document.getElementById("routeNow").classList.toggle("selected",state.route==="now");
+ document.getElementById("routeLater").classList.toggle("selected",state.route==="later");
+
+ ["roda","carrossel","ambos"].forEach(r=>document.getElementById("ride-"+r).classList.toggle("selected",state.ride===r));
+ if(state.ride){
+   document.getElementById("rideResult").textContent="Escolha registada: "+({roda:"roda gigante",carrossel:"carrossel",ambos:"as duas atrações"}[state.ride])+". O aniversariante decidiu!";
+   document.getElementById("marketDone").classList.remove("hidden");
+ }else{
+   document.getElementById("rideResult").textContent="";
+   document.getElementById("marketDone").classList.add("hidden");
+ }
+}
+function chooseBreakfast(option){state.breakfast=option;save();restoreChoices();}
+function completeMission(i){
+ if(!state.done.includes(i))state.done.push(i);
+ save();renderList();goNext();
+}
+function chooseRoute(r){state.route=r;save();restoreChoices();goNext();}
+function selectRide(r){state.ride=r;save();restoreChoices();}
+function resetGame(){
+ if(!confirm("Queres mesmo apagar o progresso e recomeçar a aventura?"))return;
+ state={done:[],route:null,ride:null,breakfast:null,cur:null};save();
+ document.getElementById("home").classList.remove("hidden");
+ document.getElementById("game").classList.add("hidden");
+ restoreChoices();renderList();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+load();
+</script>
+</body></html>
